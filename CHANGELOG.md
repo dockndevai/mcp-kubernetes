@@ -10,6 +10,7 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Fixed two moderate-severity advisories by picking up the already-in-range patched `hono`/`@hono/node-server` transitive versions (`@modelcontextprotocol/sdk`'s own ranges `^4.11.4` / `^1.19.9 || ^2.0.5` already allow them): GHSA-qv5m-9pm6-hqp3, GHSA-jpvv-r467-5p4w, GHSA-4m76-xfj5-7975, GHSA-h7mg-cq63-vhpq, GHSA-3gg2-335m-rxc6, GHSA-46wx-v44x-9hh2, GHSA-4h7h-rv7c-7m2v (via `npm audit fix`, now `hono@4.13.23` / `@hono/node-server@2.1.11`).
 - Bumped `@types/node` 26.6.6 → 26.6.11 and `vitest` 5.1.1 → 5.1.2 (both patch, in-range). `npm audit` now reports 0 vulnerabilities at both `--omit=dev --audit-level=moderate` and `--audit-level=high`.
 - Absorbed open Dependabot PRs #27, #28, #29 (all patch/minor) with the bumps above; GitHub Actions workflows were already on current major versions (no changes needed).
+- Fixed one critical and one high-severity advisory in transitive deps via `npm audit fix`: `cross-spawn` (GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh, GHSA-w3gc-668g-rf8f) and `ws` (GHSA-37g9-w4hg-h9qr). `npm audit` now reports 0 vulnerabilities at both thresholds. No other outdated packages, no open Dependabot PRs, and GitHub Actions workflows are already on current major pins.
 
 ## [0.4.1] - 2026-11-23
 
