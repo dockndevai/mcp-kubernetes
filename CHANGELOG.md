@@ -11,6 +11,7 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Bumped `@types/node` 26.6.6 → 26.6.11 and `vitest` 5.1.1 → 5.1.2 (both patch, in-range). `npm audit` now reports 0 vulnerabilities at both `--omit=dev --audit-level=moderate` and `--audit-level=high`.
 - Absorbed open Dependabot PRs #27, #28, #29 (all patch/minor) with the bumps above; GitHub Actions workflows were already on current major versions (no changes needed).
 - Fixed one critical and one high-severity advisory in transitive deps via `npm audit fix`: `cross-spawn` (GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh, GHSA-w3gc-668g-rf8f) and `ws` (GHSA-37g9-w4hg-h9qr). `npm audit` now reports 0 vulnerabilities at both thresholds. No other outdated packages, no open Dependabot PRs, and GitHub Actions workflows are already on current major pins.
+- 2026-12-14 weekly pass: `npm audit` reports 0 vulnerabilities at both `--omit=dev --audit-level=moderate` and `--audit-level=high`. Bumped `@types/node` 26.6.11 → 26.6.12 and `tsx` 4.23.15 → 4.23.16 (both patch, in-range). No open Dependabot PRs; GitHub Actions workflows already on current major pins.
 
 ## [0.4.1] - 2026-11-23
 
