@@ -12,6 +12,7 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Absorbed open Dependabot PRs #27, #28, #29 (all patch/minor) with the bumps above; GitHub Actions workflows were already on current major versions (no changes needed).
 - Fixed one critical and one high-severity advisory in transitive deps via `npm audit fix`: `cross-spawn` (GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh, GHSA-w3gc-668g-rf8f) and `ws` (GHSA-37g9-w4hg-h9qr). `npm audit` now reports 0 vulnerabilities at both thresholds. No other outdated packages, no open Dependabot PRs, and GitHub Actions workflows are already on current major pins.
 - 2026-12-14 weekly pass: `npm audit` reports 0 vulnerabilities at both `--omit=dev --audit-level=moderate` and `--audit-level=high`. Bumped `@types/node` 26.6.11 → 26.6.12 and `tsx` 4.23.15 → 4.23.16 (both patch, in-range). No open Dependabot PRs; GitHub Actions workflows already on current major pins.
+- 2026-12-21 weekly pass: `npm audit` reports 0 vulnerabilities at both `--omit=dev --audit-level=moderate` and `--audit-level=high`. Bumped `@kubernetes/client-node` 2.0.2 → 2.0.3, `@modelcontextprotocol/sdk` 1.32.2 → 1.32.3, and `typescript` 7.0.2 → 7.1.2 (all patch, in-range) via `npm update`. Absorbed open Dependabot PR #30 (`@kubernetes/client-node` 2.0.2 → 2.0.3, patch) with the bump above. GitHub Actions workflows already on current major pins (checkout@v7, setup-node@v7, codeql-action@v4, gitleaks-action@v3, action-gh-release@v3).
 
 ## [0.4.1] - 2026-11-23
 
